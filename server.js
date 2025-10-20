@@ -41,7 +41,8 @@ wss.on('connection', ws => {
 });
 
 server.listen(4000, () => {
-  console.log('🚀 WebSocket & Notify server running on http://localhost:4000');
-  console.log('👉 WebSocket endpoint: ws://localhost:4000');
-  console.log('👉 Notify API endpoint: http://localhost:4000/notify');
+  console.log('🚀 WebSocket & Notify server running on https://www.shopynits.shop:4000');
+console.log('👉 WebSocket endpoint: wss://www.shopynits.shop:4000');
+console.log('👉 Notify API endpoint: https://www.shopynits.shop:4000/notify');
+
 });
