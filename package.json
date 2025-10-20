@@ -1,5 +1,12 @@
 {
+  "name": "taptoorder-ws-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
   "dependencies": {
-    "ws": "^8.18.3"
+    "ws": "^8.18.0",
+    "http": "^0.0.1-security"
   }
 }
